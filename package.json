@@ -1,0 +1,10 @@
+{
+  "name": "com.cometores.unity.editor-tools",
+  "version": "1.0.0",
+  "displayName": "Cometores Editor Tools",
+  "description": "Reusable Unity editor tools such as git helpers and scene switcher toolbar.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Cometores"
+  }
+}

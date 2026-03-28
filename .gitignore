@@ -1,0 +1,14 @@
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated / temporary
+*.tmp
+*.temp
