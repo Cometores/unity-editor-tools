@@ -13,7 +13,7 @@ Add to your `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.cometores.unity.editor-tools": "https://github.com/cometores/unity-editor-tools.git"
+    "com.cometores.unity.editor-tools": "https://github.com/cometores/unity-editor-tools.git#upm"
   }
 }
 ```

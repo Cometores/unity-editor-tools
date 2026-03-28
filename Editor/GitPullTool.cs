@@ -1,8 +1,9 @@
 using System;
-using System.Diagnostics;
 using System.IO;
 using UnityEditor;
 using UnityEngine;
+using Process = System.Diagnostics.Process;
+using ProcessStartInfo = System.Diagnostics.ProcessStartInfo;
 
 namespace Cometores.EditorTools
 {
